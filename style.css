@@ -1,0 +1,451 @@
+*{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:white;
+      font-family:'Poppins',sans-serif;
+      overflow-x:hidden;
+    }
+
+    /* NAVBAR */
+    header{
+      width:100%;
+      position:fixed;
+      top:0;
+      left:0;
+      padding:25px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      z-index:1000;
+      backdrop-filter:blur(10px);
+      background:rgba(0,0,0,0.5);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .logo{
+      font-size:34px;
+      font-family:'Cormorant Garamond', serif;
+      font-weight:700;
+      letter-spacing:2px;
+      color:#f5d7b2;
+      text-decoration: none;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:white;
+      margin-left:35px;
+      font-size:15px;
+      letter-spacing:1px;
+      position:relative;
+      transition:0.3s;
+    }
+
+    nav a::after{
+      content:'';
+      width:0%;
+      height:1px;
+      background:#f5d7b2;
+      position:absolute;
+      left:0;
+      bottom:-6px;
+      transition:0.4s;
+    }
+
+    nav a:hover::after{
+      width:100%;
+    }
+
+    /* HERO */
+    .hero{
+      width:100%;
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+      url('https://cdn.corenexis.com/files/c/2986299720.jpg');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      padding:0 8%;
+    }
+
+    .hero-content{
+      max-width:700px;
+    }
+
+    .hero-content h1{
+      font-size:90px;
+      line-height:95px;
+      font-family:'Cormorant Garamond', serif;
+      margin-bottom:25px;
+      color:#f8e6cf;
+    }
+
+    .hero-content p{
+      font-size:18px;
+      color:#ddd;
+      line-height:32px;
+      margin-bottom:40px;
+      max-width:600px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:16px 40px;
+      border:1px solid #f5d7b2;
+      color:#f5d7b2;
+      text-decoration:none;
+      letter-spacing:2px;
+      transition:0.4s;
+      cursor: pointer;
+      background: transparent;
+      font-family: 'Poppins', sans-serif;
+      font-size: 14px;
+    }
+
+    .btn:hover{
+      background:#f5d7b2;
+      color:black;
+    }
+
+    /* FOUNDERS SECTION */
+    .founders {
+      padding: 130px 8%;
+      background: #0f0f0f;
+    }
+
+    .founders-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+      margin-top: 60px;
+    }
+
+    .founder-card {
+      background: #151515;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.03);
+      transition: 0.4s;
+      padding: 40px;
+    }
+
+    .founder-card:hover {
+      transform: translateY(-10px);
+      border-color: rgba(245, 215, 178, 0.2);
+      background: #1a1a1a;
+    }
+
+    .founder-info h3 {
+      font-size: 28px;
+      font-family: 'Cormorant Garamond', serif;
+      color: #f5d7b2;
+      margin-bottom: 5px;
+      letter-spacing: 1px;
+    }
+
+    .founder-role {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #888;
+      margin-bottom: 25px;
+    }
+
+    .founder-bio {
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 20px;
+      font-size: 14px;
+      color: #ccc;
+      line-height: 24px;
+    }
+
+    .founder-bio table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .founder-bio td {
+      padding: 6px 0;
+      vertical-align: top;
+    }
+
+    .founder-bio td.label {
+      width: 30%;
+      color: #f5d7b2;
+      font-weight: 500;
+    }
+
+    /* ABOUT COMPANY */
+    .about{
+      padding:130px 8%;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:70px;
+      align-items:center;
+      background:#151515;
+    }
+
+    .about img{
+      width:100%;
+      border-radius:20px;
+      object-fit:cover;
+      height:500px;
+    }
+
+    .about-text h2{
+      font-size:65px;
+      font-family:'Cormorant Garamond', serif;
+      margin-bottom:25px;
+      color:#f5d7b2;
+    }
+
+    .about-text p{
+      color:#cfcfcf;
+      line-height:34px;
+      font-size:16px;
+    }
+
+    /* MENU SECTION & FILTER */
+    .menu{
+      padding:130px 8%;
+      background:#0f0f0f;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .section-title h2{
+      font-size:70px;
+      font-family:'Cormorant Garamond', serif;
+      color:#f5d7b2;
+      margin-bottom:10px;
+    }
+
+    .section-title p{
+      color:#aaa;
+      letter-spacing:2px;
+    }
+
+    .menu-filters {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 50px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: transparent;
+      border: 1px solid rgba(245, 215, 178, 0.3);
+      color: #aaa;
+      padding: 10px 25px;
+      cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      letter-spacing: 1px;
+      font-size: 14px;
+      transition: 0.3s;
+      border-radius: 30px;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      border-color: #f5d7b2;
+      color: #f5d7b2;
+      background: rgba(245, 215, 178, 0.05);
+    }
+
+    .menu-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:35px;
+    }
+
+    .card{
+      background:#171717;
+      border-radius:25px;
+      overflow:hidden;
+      transition: 0.4s ease;
+      border:1px solid rgba(255,255,255,0.05);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover{
+      transform:translateY(-12px);
+      border-color: rgba(245, 215, 178, 0.2);
+    }
+
+    .card img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:30px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+
+    .card-info h3{
+      font-size:28px;
+      font-family:'Cormorant Garamond', serif;
+      margin-bottom:12px;
+      color:#f5d7b2;
+    }
+
+    .card-info p{
+      color:#bdbdbd;
+      line-height:26px;
+      margin-bottom:20px;
+      font-size: 14px;
+    }
+
+    .price{
+      color:#f8e6cf;
+      font-size:18px;
+      letter-spacing:1px;
+      font-weight: 500;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      padding-top: 15px;
+    }
+
+    /* PREMIUM SECTION / RESERVATION */
+    .premium{
+      padding:140px 8%;
+      background:
+      linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2070&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      text-align:center;
+    }
+
+    .premium h2{
+      font-size:80px;
+      font-family:'Cormorant Garamond', serif;
+      color:#f5d7b2;
+      margin-bottom:25px;
+    }
+
+    .premium p{
+      max-width:750px;
+      margin:auto;
+      color:#ddd;
+      line-height:34px;
+      margin-bottom:40px;
+    }
+
+    /* CONTACT & LOCATION SECTION */
+    .contact-section {
+      padding: 130px 8%;
+      background: #151515;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 60px;
+      align-items: center;
+    }
+
+    .contact-info h2 {
+      font-size: 60px;
+      font-family: 'Cormorant Garamond', serif;
+      color: #f5d7b2;
+      margin-bottom: 30px;
+    }
+
+    .contact-details {
+      margin-bottom: 40px;
+    }
+
+    .contact-item {
+      margin-bottom: 25px;
+    }
+
+    .contact-item h4 {
+      font-size: 14px;
+      color: #f5d7b2;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 5px;
+    }
+
+    .contact-item p, .contact-item a {
+      font-size: 16px;
+      color: #cfcfcf;
+      text-decoration: none;
+      line-height: 28px;
+    }
+
+    .contact-item a:hover {
+      color: #f5d7b2;
+    }
+
+    .map-container {
+      width: 100%;
+      height: 450px;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(245, 215, 178, 0.1);
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* FOOTER */
+    footer{
+      background:black;
+      padding:40px;
+      text-align:center;
+      color:#777;
+      letter-spacing:1px;
+      font-size: 14px;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:900px){
+      header {
+        padding: 20px 5%;
+      }
+      
+      .hero-content h1{
+        font-size:58px;
+        line-height:65px;
+      }
+
+      .about-text h2,
+      .section-title h2,
+      .premium h2,
+      .contact-info h2,
+      .founders h2{
+        font-size:45px;
+      }
+
+      nav{
+        display:none;
+      }
+
+      .contact-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 80px 5%;
+      }
+
+      .map-container {
+        height: 300px;
+      }
+    }

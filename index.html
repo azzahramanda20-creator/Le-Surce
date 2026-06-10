@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Le Sucré — Luxury Donuts & Coffee</title>
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <a href="#" class="logo">Luxury Donuts & Coffee Experience</a>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#founders">Founders</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#reservation">Reservation</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Le Sucré</h1>
+      <p>
+        Le Sucré menghadirkan pengalaman menikmati donat premium 
+        dengan sentuhan cafe modern elegan, dibuat dari bahan 
+        berkualitas tinggi dengan resep terbaik.
+      </p>
+      <a href="#menu" class="btn">EXPLORE MENU</a>
+    </div>
+  </section>
+
+  <!-- HALAMAN PROFIL PENDIRI -->
+  <section class="founders" id="founders">
+    <div class="section-title">
+      <h2>The Visionaries</h2>
+      <p>BIODATA FOUNDERS OF LE SUCRÉ</p>
+    </div>
+
+    <div class="founders-container">
+      <!-- Founder 1 -->
+      <div class="founder-card">
+        <div class="founder-info">
+          <h3>Amanda Auliya Azzahra</h3>
+          <div class="founder-role">Co-Founder & Creative Director</div>
+          <div class="founder-bio">
+            <table>
+              <tr>
+                <td class="label">Nama</td>
+                <td>: AMANDA AULIYA AZZAHRA</td>
+              </tr>
+              <tr>
+                <td class="label">Absen</td>
+                <td>: 03</td>
+              </tr>
+              <tr>
+                <td class="label">Kelas</td>
+                <td>: XI DKV 3</td>
+              </tr>
+              <tr>
+                <td class="label">Keahlian</td>
+                <td>: Visual Branding, Brand Identity, & Pastry Concept Artist.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Founder 2 -->
+      <div class="founder-card">
+        <div class="founder-info">
+          <h3>Aura Dian Rahmandani</h3>
+          <div class="founder-role">Co-Founder & Executive Chef</div>
+          <div class="founder-bio">
+            <table>
+              <tr>
+                <td class="label">Nama</td>
+                <td>: AURA DIAN RAHMANDANI</td>
+              </tr>
+              <tr>
+                <td class="label">Absen</td>
+                <td>: 06</td>
+              </tr>
+              <tr>
+                <td class="label">Kelas</td>
+                <td>: XI DKV 3</td>
+              </tr>
+              <tr>
+                <td class="label">Keahlian</td>
+                <td>: UI/UX Aesthetic, Recipe Developer, & Luxury Experience Designer.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT COMPANY -->
+  <section class="about" id="about">
+    <img src="foto/Brand mockups #design #posterdesign #poster (4).webp ">
+    <div class="about-text">
+      <h2>About</h2>
+      <p>
+        Le Sucré didirikan oleh dua perempuan muda yang memiliki passion di bidang kuliner dan kreativitas.
+Berawal dari hobi membuat makanan manis, mereka mengembangkan berbagai resep donat dengan cita rasa dan 
+tampilan yang menarik untuk anak muda. Nama Le Sucré yang berarti "manis" dalam bahasa Prancis dipilih sebagai 
+simbol harapan untuk menghadirkan kebahagiaan dan pengalaman manis melalui setiap donat yang mereka sajikan.
+      </p>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="section-title">
+      <h2>Signature Selection</h2>
+      <p>PREMIUM HANDCRAFTED SELECTION</p>
+    </div>
+
+    <!-- Filter Menu -->
+    <div class="menu-filters">
+      <button class="filter-btn active" onclick="filterMenu('all')">ALL MENU</button>
+      <button class="filter-btn" onclick="filterMenu('classic')">CLASSIC</button>
+      <button class="filter-btn" onclick="filterMenu('premium-donut')">PREMIUM DONUT</button>
+      <button class="filter-btn" onclick="filterMenu('coffee')">COFFEE</button>
+    </div>
+
+    <div class="menu-container">
+
+      <!-- ================= KATEGORI 10.000 (3 MENU) ================= -->
+      <div class="card" data-category="classic">
+        <img src="c:\Users\danyr\Downloads\WhatsApp Image 2026-06-09 at 10.50.49.jpeg" alt="Tiramisu Regal">
+        <div class="card-content">
+          <div class="card-info">
+            <h3>Tiramisu Regal</h3>
+            <p>Lembutnya tiramisu, mewahnya regal.</p>
+          </div>
+          <div class="price">Rp 10.000</div>
+        </div>
+      </div>
+
+      <div class="card" data-category="classic">
+        <img src="foto/anu.png">
+        <div class="card-content">
+          <div class="card-info">
+            <h3>Tiramisu Oreo</h3>
+            <p>Perpaduan tiramisu dan Oreo yang bikin jatuh hati.</p>
+          </div>
+          <div class="price">Rp 10.000</div>
+        </div>
+      </div>
+
+      <div class="card" data-category="classic">
+        <img src="c:\Users\danyr\Downloads\WhatsApp Image 2026-06-09 at 10.44.47.jpeg" alt="Abon Sapi">
+        <div class="card-content">
+          <div class="card-info">
+            <h3>Abon Sapi</h3>
+            <p>Gurih melimpah, nikmat tanpa batas.</p>
+          </div>
+          <div class="price">Rp 10.000</div>
+        </div>
+      </div>
+
+      <!-- ================= KATEGORI 15.000 (6 MENU) ================= -->
+      <div class="card" data-category="premium-donut">
+        <img src="c:\Users\danyr\Downloads\WhatsApp Image 2026-06-09 at 09.32.56 (1).jpeg" alt="Choco Regal">
+        <div class="card-content">
+          <div class="card-info">
+            <h3>Choco Regal</h3>
+            <p>Cokelat premium, regal yang istimewa.</p>
+          </div>
+          <div class="price">Rp 15.000</div>
+        </div>
+      </div>
+
+      <div class="card" data-category="premium-donut">
+        <img src="c:\Users\danyr\Downloads\WhatsApp Image 2026-06-09 at 09.32.57 (1).jpeg" alt="Biscoff Lotus">
+        <div class="card-content">
+          <div class="card-info">
+            <h3>Biscoff Lotus</h3>
+            <p>Manis karamel yang tak terlupakan.</p>
+          </div>
+          <div class="price">Rp 15.000</div>
+        </div>
+      </div>
+
+      <div class="card" data-category="premium-donut">
+        <img src="c:\Users\danyr\Downloads\WhatsApp Image 2026-06-09 at 09.32.57.jpeg" alt="Strawberry Cheesecuit">
+        <div class="card-content">
+          <div class="card-info">
+            <h3>Strawberry Cheesecuit</h3>
+            <p>Segar strawberry dengan perpaduan cream cheese.</p>
+          </div>
+          <div class="price">Rp 15.000</div>
+        </div>
+      </div>
+
+      <div class="card" data-category="premium-donut">
+        <img src="c:\Users\danyr\Downloads\WhatsApp Image 2026-06-09 at 09.32.56 (2).jpeg" alt="Bluberry Cheesecuit">
+        <div class="card-content">
+          <div class="card-info">
+            <h3>Bluberry Cheseecuit</h3>
+            <p>Segar bluberry dengan perpaduan cream cheese.</p>
+          </div>
+          <div class="price">Rp 15.000</div>
+        </div>
+      </div>
+
+      <div class="card" data-category="premium-donut">
+        <img src="c:\Users\danyr\Downloads\WhatsApp Image 2026-06-09 at 09.32.57 (2).jpeg" alt="Choco Crunchy">
+        <div class="card-content">
+          <div class="card-info">
+            <h3>Choco Crunchy</h3>
+            <p>Renyah di luar, lumer di hati.</p>
+          </div>
+          <div class="price">Rp 15.000</div>
+        </div>
+      </div>
+
+      <div class="card" data-category="premium-donut">
+        <img src="c:\Users\danyr\Downloads\WhatsApp Image 2026-06-09 at 09.32.56.jpeg" alt="Almond">
+        <div class="card-content">
+          <div class="card-info">
+            <h3>Almond</h3>
+            <p>Elegan, renyah, dan penuh cita rasa.</p>
+          </div>
+          <div class="price">Rp 15.000</div>
+        </div>
+      </div>
+
+      <!-- ================= KATEGORI 20.000 (3 MENU) ================= -->
+      <div class="card" data-category="coffee">
+        <img src="c:\Users\danyr\Downloads\WhatsApp Image 2026-06-09 at 10.32.01.jpeg" alt="Matcha Latte">
+        <div class="card-content">
+          <div class="card-info">
+            <h3>Matcha Latte</h3>
+            <p>Lembut, tenang, dan penuh rasa.</p>
+          </div>
+          <div class="price">Rp 20.000</div>
+        </div>
+      </div>
+
+      <div class="card" data-category="coffee">
+        <img src="c:\Users\danyr\Downloads\WhatsApp Image 2026-06-09 at 10.32.00.jpeg" alt="Caramel Macchiato">
+        <div class="card-content">
+          <div class="card-info">
+            <h3>Caramel Macchiato</h3>
+            <p>Kombinasi espresso, susu vanilla lembut, dan siraman saus karamel mewah di atasnya.</p>
+          </div>
+          <div class="price">Rp 20.000</div>
+        </div>
+      </div>
+
+      <div class="card" data-category="coffee">
+        <img src="c:\Users\danyr\Downloads\WhatsApp Image 2026-06-09 at 10.32.01 (1).jpeg" alt="Dalgona Coffee">
+        <div class="card-content">
+          <div class="card-info">
+            <h3>Dalgona Coffee</h3>
+            <p>Creamy di atas, nikmat sampai akhir.</p>
+          </div>
+          <div class="price">Rp 20.000</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- RESERVATION -->
+  <section class="premium" id="reservation">
+    <h2>Elegant Taste In Every Bite</h2>
+    <p>
+      Nikmati suasana luxury cafe dengan desain modern minimalis,
+      aroma kopi hangat, dan donat premium yang dibuat khusus 
+      untuk menghadirkan rasa bahagia di setiap gigitan.
+    </p>
+    <a href="https://wa.me/62881026406467?text=Halo%20Le%20Sucre,%20saya%20ingin%20melakukan%20reservasi%20tempat." target="_blank" class="btn">BOOK A TABLE NOW</a>
+  </section>
+
+  <!-- CONTACT & LOCATION -->
+  <section class="contact-section" id="contact">
+    <div class="contact-info">
+      <h2>Visit Our House</h2>
+      
+      <div class="contact-details">
+        <div class="contact-item">
+          <h4>Location</h4>
+          <p>Jl. Tunjungan No. 42, Genteng,<br>Surabaya, Jawa Timur 60275</p>
+        </div>
+
+        <div class="contact-item">
+          <h4>Hours</h4>
+          <p>Everyday : 09.00 AM - 10.00 PM</p>
+        </div>
+
+        <div class="contact-item">
+          <h4>Contact Phones</h4>
+          <p>Amanda: <a href="https://wa.me/62881026406467" target="_blank">0881-0264-06467</a></p>
+          <p>Aura: <a href="https://wa.me/6285784649172" target="_blank">0857-8464-9172</a></p>
+        </div>
+
+        <div class="contact-item">
+          <h4>Socials</h4>
+          <p>Instagram: <a href="#" target="_blank">@lesucre.luxury</a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Google Maps Embedding -->
+    <div class="map-container">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.944293025232!2d112.7371944!3d-7.2585917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd249969f650cd7%3A0x6b63f538e1467e41!2sJl.%20Tunjungan%2C%20Surabaya%2C%20Jawa%20Timur!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    ©️ 2026 Le Sucré — Luxury Donut & Coffee House
+  </footer>
+
+  <!-- SCRIPT UNTUK FILTER MENU -->
+  <script>
+    function filterMenu(category) {
+      // Perbarui status tombol aktif
+      const buttons = document.querySelectorAll('.filter-btn');
+      buttons.forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+
+      // Filter Item Menu
+      const cards = document.querySelectorAll('.card');
+      cards.forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
